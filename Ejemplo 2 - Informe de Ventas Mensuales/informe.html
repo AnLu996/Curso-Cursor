@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Ventas Mensuales</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .resumen {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .resumen ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .resumen li {
+            padding: 8px 0;
+            border-bottom: 1px solid #bdc3c7;
+        }
+        .resumen li:last-child {
+            border-bottom: none;
+        }
+        .highlight {
+            background-color: #3498db;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .data-table th, .data-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        .data-table th {
+            background-color: #3498db;
+            color: white;
+        }
+        .data-table tr:hover {
+            background-color: #f5f5f5;
+        }
+        .imagen {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .imagen img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .conclusiones {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Informe de Ventas Mensuales</h1>
+        
+        <div class="resumen">
+            <h2>Resumen Ejecutivo</h2>
+            <ul>
+                <li><strong>Período analizado:</strong> 2025-12-12 a 2026-01-11</li>
+                <li><strong>Total de registros:</strong> <span class="highlight">100</span></li>
+                <li><strong>Productos únicos:</strong> <span class="highlight">20</span></li>
+                <li><strong>Cantidad total vendida:</strong> <span class="highlight">312</span> unidades</li>
+                <li><strong>Ingresos totales:</strong> <span class="highlight">89,180.21 €</span></li>
+            </ul>
+        </div>
+        
+        <h2>Ventas por Mes</h2>
+        <table class='data-table'>
+<thead><tr><th>Mes</th><th>Ventas (€)</th></tr></thead>
+<tbody>
+<tr><td>2025-12</td><td>59,820.85 €</td></tr>
+<tr><td>2026-01</td><td>29,359.36 €</td></tr>
+</tbody></table>
+
+        <div class='imagen'><img src='ventas_por_mes.png' alt='Gráfico de ventas por mes'></div>
+        
+        <h2>Análisis de Productos</h2>
+        <div class="resumen">
+            <p><strong>Producto más vendido (unidades):</strong> <span class="highlight">Tablet Samsung</span> con 28 unidades</p>
+            <p><strong>Producto con mayores ingresos:</strong> <span class="highlight">Laptop HP</span> con 17,198.07 €</p>
+        </div>
+        
+        <h2>Top 5 Productos por Ingresos</h2>
+        <table class='data-table'>
+<thead><tr><th>Producto</th><th>Cantidad</th><th>Ingresos (€)</th></tr></thead>
+<tbody>
+<tr><td>Laptop HP</td><td>22</td><td>17,198.07 €</td></tr>
+<tr><td>Laptop Dell</td><td>15</td><td>13,576.94 €</td></tr>
+<tr><td>Proyector BenQ</td><td>25</td><td>11,721.99 €</td></tr>
+<tr><td>Tablet Samsung</td><td>28</td><td>9,986.45 €</td></tr>
+<tr><td>Laptop Lenovo</td><td>11</td><td>8,117.07 €</td></tr>
+</tbody></table>
+
+        <div class='imagen'><img src='top5_productos.png' alt='Top 5 productos por ingresos'></div>
+        
+        <h2>Conclusiones</h2>
+        <div class="conclusiones">
+            <ul>
+                <li>Las ventas muestran una distribución temporal que requiere análisis detallado por mes.</li>
+                <li>Existe una diferencia entre el producto más vendido en unidades y el que genera mayores ingresos, lo que sugiere una estrategia de precios diferenciada.</li>
+                <li>Los <strong>top 5 productos</strong> concentran una porción significativa de los ingresos totales.</li>
+                <li>Se recomienda analizar tendencias estacionales y ajustar inventario según la demanda de productos más rentables.</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Informe generado el 2026-01-11 09:02:51</p>
+            <p>Generado automáticamente por el sistema de análisis de ventas</p>
+        </div>
+    </div>
+</body>
+</html>

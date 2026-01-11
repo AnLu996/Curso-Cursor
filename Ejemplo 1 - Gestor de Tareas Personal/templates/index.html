@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .tareas-lista {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+        
+        .tareas-lista li {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .tareas-lista li:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tareas-lista li.completada {
+            background: #e8f5e9;
+            border-left-color: #4caf50;
+            opacity: 0.8;
+        }
+        
+        .tareas-lista li.completada s {
+            color: #666;
+        }
+        
+        .tarea-texto {
+            flex: 1;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        .tarea-texto s {
+            color: #666;
+        }
+        
+        .btn-completar {
+            background: #4caf50;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-completar:hover {
+            background: #45a049;
+        }
+        
+        .btn-eliminar {
+            background: #f44336;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-eliminar:hover {
+            background: #da190b;
+        }
+        
+        .btn-editar {
+            background: #ff9800;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-editar:hover {
+            background: #e68900;
+        }
+        
+        .botones-accion {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+        
+        .form-editar {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+            margin-top: 8px;
+        }
+        
+        .form-editar input {
+            flex: 1;
+            padding: 8px;
+            border: 2px solid #ff9800;
+            border-radius: 5px;
+            font-size: 0.95em;
+        }
+        
+        .form-editar input:focus {
+            outline: none;
+            border-color: #ff9800;
+        }
+        
+        .btn-guardar {
+            background: #4caf50;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .btn-guardar:hover {
+            background: #45a049;
+        }
+        
+        .btn-cancelar {
+            background: #999;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .btn-cancelar:hover {
+            background: #777;
+        }
+        
+        .form-agregar {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .form-agregar input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        
+        .form-agregar input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .btn-agregar {
+            background: #667eea;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-weight: bold;
+        }
+        
+        .btn-agregar:hover {
+            background: #5568d3;
+        }
+        
+        .sin-tareas {
+            text-align: center;
+            color: #999;
+            padding: 40px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gestor de Tareas</h1>
+        
+        {% if tareas %}
+            <ul class="tareas-lista">
+                {% for tarea in tareas %}
+                    <li class="{% if tarea['hecho'] %}completada{% endif %}">
+                        <span class="tarea-texto" id="texto-{{ tarea['id'] }}">
+                            {% if tarea['hecho'] %}
+                                <s>{{ tarea['texto'] }}</s>
+                            {% else %}
+                                {{ tarea['texto'] }}
+                            {% endif %}
+                        </span>
+                        <div class="botones-accion">
+                            {% if not tarea['hecho'] %}
+                                <a href="/completar/{{ tarea['id'] }}" class="btn-completar">Completar</a>
+                            {% endif %}
+                            <form action="/editar/{{ tarea['id'] }}" method="post" style="display: none;" id="form-editar-{{ tarea['id'] }}">
+                                <div class="form-editar">
+                                    <input type="text" name="texto_editado" value="{{ tarea['texto'] }}" required>
+                                    <button type="submit" class="btn-guardar">Guardar</button>
+                                    <button type="button" class="btn-cancelar" onclick="cancelarEdicion({{ tarea['id'] }})">Cancelar</button>
+                                </div>
+                            </form>
+                            <span id="botones-{{ tarea['id'] }}">
+                                <a href="javascript:void(0)" onclick="mostrarEdicion({{ tarea['id'] }})" class="btn-editar">Editar</a>
+                                <a href="/eliminar/{{ tarea['id'] }}" class="btn-eliminar" onclick="return confirmarEliminacion()">Eliminar</a>
+                            </span>
+                        </div>
+                    </li>
+                {% endfor %}
+            </ul>
+            
+            <script>
+                function mostrarEdicion(id) {
+                    document.getElementById('texto-' + id).style.display = 'none';
+                    document.getElementById('botones-' + id).style.display = 'none';
+                    document.getElementById('form-editar-' + id).style.display = 'block';
+                    var input = document.querySelector('#form-editar-' + id + ' input');
+                    input.focus();
+                    input.select();
+                }
+                
+                function cancelarEdicion(id) {
+                    document.getElementById('texto-' + id).style.display = 'block';
+                    document.getElementById('botones-' + id).style.display = 'flex';
+                    document.getElementById('form-editar-' + id).style.display = 'none';
+                }
+                
+                function confirmarEliminacion() {
+                    return confirm('¿Estás seguro de eliminar esta tarea?');
+                }
+            </script>
+        {% else %}
+            <p class="sin-tareas">No hay tareas aún. ¡Agrega una nueva tarea para comenzar!</p>
+        {% endif %}
+        
+        <form action="/agregar" method="post" class="form-agregar">
+            <input type="text" name="texto_tarea" placeholder="Nueva tarea..." required>
+            <button type="submit" class="btn-agregar">Agregar</button>
+        </form>
+    </div>
+</body>
+</html>

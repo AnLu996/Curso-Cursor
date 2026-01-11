@@ -1,0 +1,101 @@
+fecha,producto,cantidad,precio
+2025-12-12,Proyector BenQ,5,489.29
+2025-12-12,Impresora HP,1,117.61
+2025-12-12,Altavoz USB,3,44.81
+2025-12-13,Smartwatch,5,211.94
+2025-12-13,Memoria RAM 8GB,3,48.18
+2025-12-13,Laptop Dell,1,849.31
+2025-12-15,Laptop HP,2,753.93
+2025-12-16,SSD 500GB,2,92.57
+2025-12-16,Auriculares Bluetooth,2,74.32
+2025-12-16,Auriculares Bluetooth,4,73.31
+2025-12-17,Smartphone Xiaomi,1,292.98
+2025-12-17,Memoria RAM 8GB,1,49.74
+2025-12-19,Webcam HD,5,58.71
+2025-12-19,Memoria RAM 8GB,5,52.44
+2025-12-19,Disco Duro Externo 1TB,1,75.41
+2025-12-19,Smartwatch,3,207.65
+2025-12-19,Altavoz USB,1,47.64
+2025-12-20,Disco Duro Externo 1TB,4,73.09
+2025-12-20,Teclado Mecánico,5,84.78
+2025-12-20,Memoria RAM 8GB,4,48.69
+2025-12-21,Tablet Samsung,3,322.25
+2025-12-21,Disco Duro Externo 1TB,4,68.29
+2025-12-21,Laptop HP,5,764.66
+2025-12-22,Smartphone Xiaomi,1,309.55
+2025-12-22,Proyector BenQ,3,492.87
+2025-12-22,Laptop Dell,3,987.93
+2025-12-22,Impresora HP,3,122.44
+2025-12-23,Auriculares Bluetooth,4,83.92
+2025-12-23,Laptop Dell,1,949.62
+2025-12-23,Micrófono Blue Yeti,3,125.53
+2025-12-23,Smartphone Xiaomi,3,283.86
+2025-12-23,Cámara Canon,2,616.11
+2025-12-24,Cámara Canon,2,635.91
+2025-12-24,Tablet Samsung,4,382.12
+2025-12-25,Mouse Inalámbrico,5,23.81
+2025-12-25,Proyector BenQ,1,474.56
+2025-12-25,Laptop Dell,3,846.32
+2025-12-25,Tablet Samsung,5,340.15
+2025-12-25,SSD 500GB,1,90.57
+2025-12-25,Smartwatch,4,194.38
+2025-12-26,Tablet Samsung,5,349.85
+2025-12-26,Laptop HP,2,691.33
+2025-12-26,Teclado Mecánico,4,90.56
+2025-12-27,Micrófono Blue Yeti,4,117.89
+2025-12-27,Impresora HP,1,128.34
+2025-12-27,Tablet Samsung,4,377.15
+2025-12-27,Memoria RAM 8GB,1,46.65
+2025-12-28,Tablet Samsung,2,371.38
+2025-12-28,Smartwatch,3,213.56
+2025-12-28,SSD 500GB,3,95.6
+2025-12-28,Webcam HD,1,60.79
+2025-12-28,Laptop Lenovo,3,750.37
+2025-12-29,Escáner Epson,4,151.07
+2025-12-29,Impresora HP,2,140.99
+2025-12-30,Laptop HP,4,817.99
+2025-12-30,"Monitor 27""",1,328.85
+2025-12-30,Auriculares Bluetooth,4,77.86
+2025-12-31,Tablet Samsung,3,375.08
+2025-12-31,Laptop HP,5,817.95
+2025-12-31,Laptop Dell,4,853.9
+2025-12-31,Smartwatch,3,198.94
+2025-12-31,Proyector BenQ,5,487.96
+2025-12-31,Webcam HD,2,56.94
+2025-12-31,Proyector BenQ,4,434.38
+2026-01-01,Smartwatch,5,203.99
+2026-01-01,Altavoz USB,5,45.84
+2026-01-01,Micrófono Blue Yeti,4,137.8
+2026-01-01,Laptop Lenovo,5,718.53
+2026-01-01,Auriculares Bluetooth,4,82.83
+2026-01-01,Webcam HD,5,63.06
+2026-01-02,Micrófono Blue Yeti,2,123.1
+2026-01-02,Tablet Samsung,2,332.31
+2026-01-03,Teclado Mecánico,3,85.85
+2026-01-03,Smartwatch,2,208.03
+2026-01-04,Proyector BenQ,5,433.43
+2026-01-04,Micrófono Blue Yeti,1,122.63
+2026-01-04,Impresora HP,3,142.81
+2026-01-04,Teclado Mecánico,1,83.8
+2026-01-05,Laptop Dell,3,953.22
+2026-01-05,Memoria RAM 8GB,4,50.69
+2026-01-05,Escáner Epson,3,159.3
+2026-01-05,Teclado Mecánico,4,97.9
+2026-01-05,Micrófono Blue Yeti,5,120.75
+2026-01-05,Altavoz USB,4,41.43
+2026-01-05,Laptop HP,2,791.91
+2026-01-06,Cámara Canon,4,634.62
+2026-01-06,Memoria RAM 8GB,3,54.69
+2026-01-06,Memoria RAM 8GB,3,50.94
+2026-01-06,SSD 500GB,5,93.76
+2026-01-07,Smartphone Xiaomi,2,270.68
+2026-01-08,Altavoz USB,2,49.54
+2026-01-08,Smartphone Xiaomi,3,316.41
+2026-01-08,Laptop Lenovo,3,757.77
+2026-01-09,Laptop HP,2,769.36
+2026-01-10,Auriculares Bluetooth,3,82.55
+2026-01-10,SSD 500GB,5,89.16
+2026-01-10,Smartphone Xiaomi,2,320.58
+2026-01-10,Smartphone Xiaomi,5,277.95
+2026-01-11,Webcam HD,4,54.99
+2026-01-11,Proyector BenQ,2,488.95

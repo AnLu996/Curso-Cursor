@@ -1,0 +1,70 @@
+
+======================================================================
+        INFORME DE VENTAS MENSUALES
+======================================================================
+
+Fecha de generación: 2026-01-11 09:02:51
+
+======================================================================
+RESUMEN EJECUTIVO
+======================================================================
+
+Período analizado:      2025-12-12 a 2026-01-11
+Total de registros:     100
+Productos únicos:       20
+Cantidad total vendida: 312 unidades
+Ingresos totales:       89,180.21 €
+
+======================================================================
+VENTAS POR MES
+======================================================================
+
+Mes        Ventas (€)
+----------------------------------------------------------------------
+2025-12            59,820.85 €
+2026-01            29,359.36 €
+
+======================================================================
+ANÁLISIS DE PRODUCTOS
+======================================================================
+
+Producto más vendido (unidades):  Tablet Samsung
+                                    Total: 28 unidades
+
+Producto con mayores ingresos:    Laptop HP
+                                    Total: 17,198.07 €
+
+======================================================================
+TOP 5 PRODUCTOS POR INGRESOS
+======================================================================
+
+Producto                        Cantidad    Ingresos (€)
+----------------------------------------------------------------------
+Laptop HP                            22       17,198.07 €
+Laptop Dell                          15       13,576.94 €
+Proyector BenQ                       25       11,721.99 €
+Tablet Samsung                       28        9,986.45 €
+Laptop Lenovo                        11        8,117.07 €
+
+======================================================================
+CONCLUSIONES
+======================================================================
+
+1. Las ventas muestran una distribución temporal que requiere análisis 
+   detallado por mes.
+
+2. Existe una diferencia entre el producto más vendido en unidades y el 
+   que genera mayores ingresos, lo que sugiere una estrategia de precios 
+   diferenciada.
+
+3. Los top 5 productos concentran una porción significativa de los ingresos 
+   totales.
+
+4. Se recomienda analizar tendencias estacionales y ajustar inventario según 
+   la demanda de productos más rentables.
+
+5. Las imágenes de los gráficos están disponibles en:
+   - ventas_por_mes.png
+   - top5_productos.png
+
+======================================================================
